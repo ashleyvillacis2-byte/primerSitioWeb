@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1 id="titulo-principal">Mi sitio web de Tecnología</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="acerca.html">Acerca de</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="registro.html">Registro</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="contenedor">
+
+    <h2>Formulario de Registro</h2>
+
+    <form action="">
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" required>
+
+        <label>Género:</label>
+        <div class="radio-group">
+            <input type="radio" name="genero" id="masculino" value="masculino">
+            <label for="masculino">Masculino</label>
+
+            <input type="radio" name="genero" id="femenino" value="femenino">
+            <label for="femenino">Femenino</label>
+        </div>
+
+        <label for="pais">País de residencia:</label>
+        <select id="pais" name="pais">
+            <option value="">--Selecciona--</option>
+            <option value="ecuador">Ecuador</option>
+            <option value="argentina">Argentina</option>
+            <option value="colombia">Colombia</option>
+        </select>
+
+        <label for="fechaNac">Fecha de nacimiento:</label>
+        <input type="date" id="fechaNac" name="fechaNac">
+
+        <button type="submit">Registrar</button>
+
+    </form>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Mi sitio web. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
